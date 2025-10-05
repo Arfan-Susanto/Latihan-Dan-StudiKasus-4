@@ -1,0 +1,49 @@
+    /* ===== LATAR & POSISI ===== */
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: linear-gradient(to bottom, #0d343a, #000);
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ===== AREA HUJAN ===== */
+    .rain {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .drop {
+      position: absolute;
+      width: 2px;
+      height: 15px;
+      background: rgba(255, 255, 255, 0.8);
+      bottom: 100%;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+
+    /* ===== KARTU CUACA ===== */
+    .card {
+      position: relative;
+      z-index: 10;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #333;
+      max-width: 500px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
